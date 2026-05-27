@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>测测你是哪种宝石</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" aria-live="polite">
+    <section id="startScreen" class="screen start-screen active">
+      <div class="sigil" aria-hidden="true"></div>
+      <p class="eyebrow">MIDNIGHT GEM TEST</p>
+      <h1>测测你是哪种宝石</h1>
+      <p class="subtitle">十二个瞬间，照见你灵魂深处的微光。</p>
+      <div class="meta">
+        <span>12 道题</span>
+        <span>12 种宝石</span>
+        <span>约 3 分钟</span>
+      </div>
+      <button class="primary-btn" type="button" id="startBtn">开始测验</button>
+    </section>
+
+    <section id="quizScreen" class="screen quiz-screen">
+      <div class="progress-dots" id="progressDots" aria-hidden="true"></div>
+      <p class="question-count" id="questionCount"></p>
+      <h2 class="question-text" id="questionText"></h2>
+      <div class="options" id="optionsContainer"></div>
+      <div class="nav-row">
+        <button class="text-btn" type="button" id="prevBtn">上一题</button>
+        <button class="text-btn" type="button" id="restartSmallBtn">重来</button>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="screen result-screen">
+      <p class="eyebrow">YOUR GEMSTONE</p>
+      <div id="gemVisual" class="gem-visual" aria-hidden="true"></div>
+      <p class="result-label">你的宝石是</p>
+      <h2 class="result-name" id="resultName"></h2>
+      <p class="result-title" id="resultTitle"></p>
+      <p class="result-poem" id="resultPoem"></p>
+      <div class="result-desc" id="resultDesc"></div>
+      <div class="score-panel">
+        <h3>宝石能量分布</h3>
+        <div id="scoreBars"></div>
+      </div>
+      <div class="result-actions">
+        <button class="primary-btn" type="button" id="saveImageBtn">保存结果长图</button>
+        <button class="secondary-btn" type="button" id="restartBtn">重新测试</button>
+      </div>
+      <p class="save-hint" id="saveHint"></p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
